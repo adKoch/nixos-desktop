@@ -25,6 +25,11 @@
       url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # itil (programs/itil.nix): pinned to a release tag; bump the tag to upgrade.
+    itil-mngr = {
+      url = "github:adKoch/itil-mngr/v0.3.1";
+    };
   };
 
   outputs = {
@@ -36,6 +41,7 @@
     sops-nix,
     hermes-agent,
     antigravity-nix,
+    itil-mngr,
   } @ inputs: {
     inherit (self) outputs;
     nixosConfigurations.desktop = nixpkgs.lib.nixosSystem {

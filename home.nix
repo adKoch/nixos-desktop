@@ -23,6 +23,7 @@
     ./programs/opencode.nix
     ./programs/tinfoil.nix
     ./programs/terminal.nix
+    ./programs/itil.nix
   ];
 
   # Enable bash in home-manager to auto-source session variables

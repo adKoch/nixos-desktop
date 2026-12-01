@@ -8,6 +8,11 @@
 # and consider bumping versions to their latest releases before doing so.
 # Each entry includes the source URL so you know where to look for updates.
 
+# itil — local ITSM tool for work records (the ctxm itil templates), a flake input pinned by tag
+# Source: https://github.com/adKoch/itil-mngr/tags (the tag in flake.nix's itil-mngr input)
+# Used in: programs/itil.nix
+itil = 0.3.1
+
 # OpenCode — model-agnostic AI coding assistant
 # Source: https://registry.npmjs.org/@opencode/cli-linux-x64 (v2; 1.x was opencode-linux-x64)
 # Used in: programs/opencode.nix
