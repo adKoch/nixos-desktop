@@ -10,12 +10,12 @@
   # registers as its apt source, and it keeps every release addressable.
   chatgpt-desktop = pkgs.stdenv.mkDerivation rec {
     pname = "chatgpt-desktop";
-    version = "26.1111.21308";
+    version = "26.1120.50957";
 
     src = pkgs.fetchurl {
       url = "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_${version}_amd64.deb";
       # Matches the SHA256 published in the repository's Packages index.
-      hash = "sha256-S0Q7xVc1ChsZO8LxuuIHyeo8n7XZT3yUpdPbqotVI1I=";
+      hash = "sha256-6Ks435bWBw/V1FgqYGSQY3coJDu1Kentrhmz8KbmZNI=";
     };
 
     nativeBuildInputs = [

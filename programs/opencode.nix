@@ -5,11 +5,11 @@
   home.packages = [
     (pkgs.stdenv.mkDerivation rec {
       pname = "opencode";
-      version = "2.3.0";
+      version = "2.4.3";
 
       src = pkgs.fetchurl {
         url = "https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-${version}.tgz";
-        hash = "sha256-QI+FS1+seFejtN9OeD06i3D1zIx8MYeqwJxb4FdsFK4=";
+        hash = "sha256-4fvenAQbq1R4QhSdCSc/OHqkBi/aUfnBavfcM5q7Ab4=";
       };
 
       # A Bun single-file executable: the app is a payload appended to the

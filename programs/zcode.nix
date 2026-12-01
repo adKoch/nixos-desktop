@@ -10,12 +10,12 @@
   # then bump version + hash here and in versions.txt.
   zcode = pkgs.stdenv.mkDerivation rec {
     pname = "zcode";
-    version = "3.17.2";
+    version = "3.18.2";
 
     src = pkgs.fetchurl {
       url = "https://cdn-zcode.z.ai/zcode/electron/releases/${version}/linux-x64/ZCode-${version}-linux-x64.deb";
       # Matches the SHA-512 in that release's latest.yml.
-      hash = "sha256-hux7KnlcRq5W5zE1BDAKM3wzxoJnwo+WoDcmpPWv9XU=";
+      hash = "sha256-p+Bm7rAY0V5ANUahTdNpIiD8mXZ2mx81JaBiDPqXT3M=";
     };
 
     nativeBuildInputs = [

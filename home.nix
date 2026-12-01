@@ -13,7 +13,7 @@
     ./programs/claude-code.nix
     ./programs/claude-desktop.nix
     ./programs/chatgpt-desktop.nix
-    ./programs/zcode.nix
+    # ./programs/zcode.nix  # disabled for now; uncomment to reinstall
     ./programs/codex.nix
     ./programs/lmstudio.nix
     ./programs/mistral-vibe.nix
